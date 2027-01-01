@@ -3,6 +3,7 @@
 import { Box, HStack, VStack, Text, Link } from '@chakra-ui/react'
 import NextLink from 'next/link'
 import { SiteContainer } from '@/components/layout/SiteContainer'
+import { resetConsent } from '@/lib/consent'
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -60,6 +61,14 @@ export function Footer() {
               transition="color 0.2s"
             >
               Politique de confidentialite
+            </Link>
+            <Link
+              as="button"
+              onClick={resetConsent}
+              _hover={{ color: 'orange.500' }}
+              transition="color 0.2s"
+            >
+              Cookies
             </Link>
           </HStack>
 
