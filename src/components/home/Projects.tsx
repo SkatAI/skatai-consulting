@@ -81,7 +81,7 @@ export function Projects() {
         'An independent publication on European digital money, written by AI journalists and edited by a human. A fascinating subject, and a real test of how well AI can write.',
       tags: ['AI writing', 'Personas', 'Digital euro'],
       link: '/blog/fungibles_project',
-      image: '/images/blog/fungibles.png',
+      image: '/images/blog/fungibles_payment.jpg',
     },
     {
       title: 'Mimesis',
@@ -105,13 +105,6 @@ export function Projects() {
         'Led the migration from bespoke scikit-learn models to Vertex AI AutoML to improve real-time taxi pricing accuracy, scalability, and cost efficiency across a global marketplace.',
       tags: ['Forecasting', 'GCP', 'MLOps'],
       link: '/blog/karhoo_lead_ML',
-    },
-    {
-      title: 'AI-Driven PMF Validation',
-      project_description:
-        'How AI helped validate startup ideas quickly, even when the business case didn’t hold',
-      tags: ['AI experimentation', 'product–market fit', 'startup strategy', 'rapid prototyping'],
-      link: '/blog/testing_ideas_with_AI',
     },
   ]
 
@@ -141,7 +134,7 @@ export function Projects() {
             A snapshot of the kind of work I deliver.
           </Text>
         </VStack>
-        <SimpleGrid columns={{ base: 1, md: 2, lg: 3 }} gap={6}>
+        <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} gap={6}>
           {projects.map((project) => (
             <ProjectCard key={project.title} {...project} />
           ))}
