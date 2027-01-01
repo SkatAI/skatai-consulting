@@ -130,9 +130,14 @@ export default function CoursesPage() {
                         >
                           {course.description}
                         </Text>
-                        <Text color={hasBackground ? 'rgba(255,255,255,0.7)' : 'gray.400'} fontSize="xs">
-                          {course.chapters} chapters
-                        </Text>
+                        {course.chapters > 0 && (
+                          <Text
+                            color={hasBackground ? 'rgba(255,255,255,0.7)' : 'gray.400'}
+                            fontSize="xs"
+                          >
+                            {course.chapters} {course.chapters === 1 ? 'chapter' : 'chapters'}
+                          </Text>
+                        )}
                         <HStack flexWrap="wrap" gap={2}>
                           {course.tags.map((tag) =>
                             hasBackground ? (

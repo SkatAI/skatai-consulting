@@ -1,0 +1,21 @@
+title: MLOps - DPE Ademe
+description: "Un projet MLOps complet sur le jeu de données DPE tertiaire de l'ADEME, du notebook à l'intégration continue."
+sessions:
+  - file: 2023-10-01-chapitre_01.md
+    slug: chapitre_01
+    title: "Le dataset DPE tertiaire de l'ADEME"
+  - file: 2023-10-02-chapitre_02.md
+    slug: chapitre_02
+    title: "Entraîner un modèle prédictif du DPE"
+  - file: 2023-10-03-chapitre_03.md
+    slug: chapitre_03
+    title: "Du notebook aux scripts"
+  - file: 2023-10-04-chapitre_04.md
+    slug: chapitre_04
+    title: "Git et GitHub"
+  - file: 2023-10-05-chapitre_05.md
+    slug: chapitre_05
+    title: "Améliorer votre code"
+  - file: 2023-10-06-chapitre_06.md
+    slug: chapitre_06
+    title: "Premiers pas en CI/CD"

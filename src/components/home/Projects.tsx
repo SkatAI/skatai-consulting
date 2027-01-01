@@ -76,6 +76,14 @@ function ProjectCard({ title, project_description, tags, image: _image, link, li
 export function Projects() {
   const projects = [
     {
+      title: 'Fungibles',
+      project_description:
+        'An independent publication on European digital money, written by AI journalists and edited by a human. A fascinating subject, and a real test of how well AI can write.',
+      tags: ['AI writing', 'Personas', 'Digital euro'],
+      link: '/blog/fungibles_project',
+      image: '/images/blog/fungibles.png',
+    },
+    {
       title: 'Mimesis',
       project_description:
         'Interview training platform with adaptive AI personas. Rapid delivery using agentic AI coding practices and deep conceptual work on persona design as a proxy for human social behavior.',
@@ -133,7 +141,7 @@ export function Projects() {
             A snapshot of the kind of work I deliver.
           </Text>
         </VStack>
-        <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} gap={6}>
+        <SimpleGrid columns={{ base: 1, md: 2, lg: 3 }} gap={6}>
           {projects.map((project) => (
             <ProjectCard key={project.title} {...project} />
           ))}
