@@ -25,6 +25,6 @@ So I built [Fungibles](https://fungibles.eu), an independent publication on Euro
 
 The journalists are AI personas. I am the only human in the newsroom, and I edit and publish every piece.
 
-The fun part was also making AI models write good quality articles. It is suprisingly difficult. I had to rethink my generation proces multiple times and design a set of skills and agent roles. I am getting there. It's not as good as real journalist but much better than the slop we are seeing everywhere.  
+The fun part was also making AI models write good quality articles. It is surprisingly difficult. I had to rethink my generation process multiple times and design a set of skills and agent roles. I am getting there. It's not as good as a real journalist but much better than the slop we are seeing everywhere.  
 
 Have a look at [fungibles.eu](https://fungibles.eu) and tell me what you think.
